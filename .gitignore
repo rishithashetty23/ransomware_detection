@@ -1,0 +1,42 @@
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+*.env
+
+# Flask
+instance/
+.webassets-cache
+
+# Machine Learning models (optional - if too large)
+*.pkl
+
+# Temporary files
+temp_uploads/*
+!temp_uploads/.gitkeep
+quarantine/*
+!quarantine/.gitkeep
+
+# React
+node_modules/
+build/
+dist/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
